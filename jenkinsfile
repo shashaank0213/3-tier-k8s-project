@@ -1,0 +1,16 @@
+pipeline {
+    agent any
+
+
+    environment {
+        DOCKERHUB_USER = 'shashaank0213"
+        DOCKERHUB_PASS = 'password'
+    }
+ 
+    stage {
+       stage('clone repo') {
+          steps {
+             git 'https://github.com/shashaank0213/k8s-app.git'
+          }
+       }
+
